@@ -1,0 +1,57 @@
+[
+  {
+    "bbox": [
+      151,
+      117,
+      322,
+      359
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 0
+  },
+  {
+    "bbox": [
+      365,
+      200,
+      478,
+      363
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 1
+  },
+  {
+    "bbox": [
+      648,
+      120,
+      729,
+      218
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 2
+  },
+  {
+    "bbox": [
+      709,
+      67,
+      774,
+      141
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 3
+  },
+  {
+    "bbox": [
+      147,
+      188,
+      325,
+      356
+    ],
+    "source": "replicated",
+    "src_index": 0,
+    "dst_index": 0
+  }
+]

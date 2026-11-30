@@ -1,0 +1,17 @@
+# Python 3.10
+#
+# scikit-image is pinned to 0.19.x: the generation scripts use
+# match_histograms(..., channel_axis=-1) (added in 0.19), and imagecorruptions 1.1.2
+# calls gaussian(..., multichannel=True) for glass blur (removed after 0.19).
+numpy<2
+opencv-python
+scikit-image>=0.19,<0.20
+tqdm
+
+# Corruption generation (corruption/)
+imagecorruptions==1.1.2
+
+# Manipulation generation (generation/)
+ultralytics
+insightface==0.7.3
+onnxruntime-gpu   # replace with `onnxruntime` for CPU-only runs (--device cpu)

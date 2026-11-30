@@ -1,0 +1,105 @@
+{
+    "image_path": "/home/sharayu/Real/real2816.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        96.88512420654297,
+        113.20540618896484,
+        147.41883850097656,
+        182.9887237548828
+    ],
+    "destination_bbox": [
+        189.8194122314453,
+        159.31179809570312,
+        241.68736267089844,
+        225.4351043701172
+    ],
+    "source_yolo_track_id": 5,
+    "destination_yolo_track_id": 8,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 5,
+            "bbox": [
+                84,
+                107,
+                152,
+                186
+            ]
+        },
+        {
+            "id": 8,
+            "bbox": [
+                179,
+                157,
+                252,
+                232
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                247,
+                94,
+                309,
+                165
+            ]
+        },
+        {
+            "id": 7,
+            "bbox": [
+                386,
+                104,
+                443,
+                172
+            ]
+        },
+        {
+            "id": 0,
+            "bbox": [
+                486,
+                77,
+                551,
+                154
+            ]
+        },
+        {
+            "id": 6,
+            "bbox": [
+                598,
+                87,
+                650,
+                156
+            ]
+        },
+        {
+            "id": 3,
+            "bbox": [
+                647,
+                126,
+                708,
+                192
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                745,
+                98,
+                809,
+                174
+            ]
+        },
+        {
+            "id": 4,
+            "bbox": [
+                859,
+                89,
+                923,
+                159
+            ]
+        }
+    ]
+}

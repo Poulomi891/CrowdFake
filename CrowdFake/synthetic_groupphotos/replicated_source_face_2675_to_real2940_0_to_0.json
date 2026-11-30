@@ -1,0 +1,46 @@
+[
+  {
+    "bbox": [
+      297,
+      167,
+      428,
+      343
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 0
+  },
+  {
+    "bbox": [
+      441,
+      193,
+      563,
+      357
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 1
+  },
+  {
+    "bbox": [
+      572,
+      114,
+      710,
+      303
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 2
+  },
+  {
+    "bbox": [
+      294,
+      210,
+      426,
+      344
+    ],
+    "source": "replicated",
+    "src_index": 0,
+    "dst_index": 0
+  }
+]

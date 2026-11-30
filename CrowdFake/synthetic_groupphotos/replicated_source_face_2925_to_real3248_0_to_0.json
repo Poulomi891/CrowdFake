@@ -1,0 +1,167 @@
+[
+  {
+    "bbox": [
+      89,
+      316,
+      193,
+      423
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 0
+  },
+  {
+    "bbox": [
+      111,
+      73,
+      129,
+      95
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 1
+  },
+  {
+    "bbox": [
+      163,
+      130,
+      180,
+      152
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 2
+  },
+  {
+    "bbox": [
+      304,
+      118,
+      314,
+      133
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 3
+  },
+  {
+    "bbox": [
+      333,
+      267,
+      430,
+      363
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 4
+  },
+  {
+    "bbox": [
+      372,
+      129,
+      387,
+      146
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 5
+  },
+  {
+    "bbox": [
+      561,
+      117,
+      578,
+      139
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 6
+  },
+  {
+    "bbox": [
+      618,
+      206,
+      710,
+      322
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 7
+  },
+  {
+    "bbox": [
+      641,
+      111,
+      655,
+      129
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 8
+  },
+  {
+    "bbox": [
+      675,
+      59,
+      689,
+      77
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 9
+  },
+  {
+    "bbox": [
+      708,
+      121,
+      731,
+      150
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 10
+  },
+  {
+    "bbox": [
+      758,
+      119,
+      771,
+      137
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 11
+  },
+  {
+    "bbox": [
+      847,
+      252,
+      938,
+      366
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 12
+  },
+  {
+    "bbox": [
+      901,
+      167,
+      944,
+      213
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 13
+  },
+  {
+    "bbox": [
+      954,
+      147,
+      979,
+      180
+    ],
+    "source": "original",
+    "src_index": null,
+    "dst_index": 14
+  }
+]

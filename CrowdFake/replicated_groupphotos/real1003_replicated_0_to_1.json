@@ -1,0 +1,105 @@
+{
+    "image_path": "/home/sharayu/Real/real1003.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        89.91873168945312,
+        168.9351043701172,
+        110.02803039550781,
+        193.63365173339844
+    ],
+    "destination_bbox": [
+        149.82928466796875,
+        191.47019958496094,
+        168.91209411621094,
+        216.41055297851562
+    ],
+    "source_yolo_track_id": 1,
+    "destination_yolo_track_id": 3,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 1,
+            "bbox": [
+                87,
+                167,
+                113,
+                195
+            ]
+        },
+        {
+            "id": 3,
+            "bbox": [
+                149,
+                189,
+                170,
+                216
+            ]
+        },
+        {
+            "id": 7,
+            "bbox": [
+                163,
+                103,
+                187,
+                131
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                201,
+                119,
+                221,
+                144
+            ]
+        },
+        {
+            "id": 6,
+            "bbox": [
+                227,
+                174,
+                248,
+                199
+            ]
+        },
+        {
+            "id": 8,
+            "bbox": [
+                247,
+                96,
+                268,
+                126
+            ]
+        },
+        {
+            "id": 0,
+            "bbox": [
+                289,
+                188,
+                308,
+                214
+            ]
+        },
+        {
+            "id": 4,
+            "bbox": [
+                292,
+                104,
+                315,
+                130
+            ]
+        },
+        {
+            "id": 5,
+            "bbox": [
+                324,
+                161,
+                350,
+                187
+            ]
+        }
+    ]
+}

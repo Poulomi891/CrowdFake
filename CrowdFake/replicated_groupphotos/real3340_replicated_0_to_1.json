@@ -1,0 +1,114 @@
+{
+    "image_path": "/home/sharayu/Real/real3340.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        187.7098846435547,
+        188.40640258789062,
+        225.6603240966797,
+        236.65719604492188
+    ],
+    "destination_bbox": [
+        243.7310028076172,
+        148.33108520507812,
+        294.65777587890625,
+        219.07321166992188
+    ],
+    "source_yolo_track_id": null,
+    "destination_yolo_track_id": 7,
+    "source_yolo_pos": null,
+    "destination_yolo_pos": 0,
+    "face_coordinates": [
+        {
+            "id": 7,
+            "bbox": [
+                236,
+                141,
+                304,
+                222
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                290,
+                211,
+                358,
+                299
+            ]
+        },
+        {
+            "id": 6,
+            "bbox": [
+                351,
+                83,
+                429,
+                171
+            ]
+        },
+        {
+            "id": 3,
+            "bbox": [
+                455,
+                361,
+                524,
+                440
+            ]
+        },
+        {
+            "id": 0,
+            "bbox": [
+                463,
+                225,
+                525,
+                299
+            ]
+        },
+        {
+            "id": 5,
+            "bbox": [
+                499,
+                125,
+                553,
+                192
+            ]
+        },
+        {
+            "id": 4,
+            "bbox": [
+                597,
+                95,
+                662,
+                161
+            ]
+        },
+        {
+            "id": 8,
+            "bbox": [
+                606,
+                174,
+                671,
+                261
+            ]
+        },
+        {
+            "id": 9,
+            "bbox": [
+                686,
+                398,
+                760,
+                482
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                720,
+                167,
+                777,
+                232
+            ]
+        }
+    ]
+}

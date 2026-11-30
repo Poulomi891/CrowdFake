@@ -1,0 +1,105 @@
+{
+    "image_path": "/home/sharayu/Real/real1047.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        66.05573272705078,
+        69.26465606689453,
+        99.50083923339844,
+        114.78992462158203
+    ],
+    "destination_bbox": [
+        103.62030029296875,
+        103.41490173339844,
+        135.0709991455078,
+        142.15003967285156
+    ],
+    "source_yolo_track_id": 0,
+    "destination_yolo_track_id": 6,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 0,
+            "bbox": [
+                60,
+                65,
+                108,
+                117
+            ]
+        },
+        {
+            "id": 6,
+            "bbox": [
+                91,
+                97,
+                142,
+                145
+            ]
+        },
+        {
+            "id": 8,
+            "bbox": [
+                166,
+                112,
+                204,
+                156
+            ]
+        },
+        {
+            "id": 3,
+            "bbox": [
+                171,
+                68,
+                208,
+                112
+            ]
+        },
+        {
+            "id": 4,
+            "bbox": [
+                211,
+                133,
+                249,
+                173
+            ]
+        },
+        {
+            "id": 5,
+            "bbox": [
+                227,
+                92,
+                272,
+                135
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                291,
+                83,
+                335,
+                127
+            ]
+        },
+        {
+            "id": 7,
+            "bbox": [
+                333,
+                113,
+                370,
+                152
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                357,
+                71,
+                402,
+                123
+            ]
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "image_path": "/home/sharayu/Real/real365.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        193.44471740722656,
+        221.15231323242188,
+        432.4871826171875,
+        527.8341674804688
+    ],
+    "destination_bbox": [
+        592.8425903320312,
+        70.18872833251953,
+        847.4019165039062,
+        414.0911865234375
+    ],
+    "source_yolo_track_id": 0,
+    "destination_yolo_track_id": 1,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 0,
+            "bbox": [
+                160,
+                209,
+                444,
+                534
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                581,
+                57,
+                860,
+                433
+            ]
+        }
+    ]
+}

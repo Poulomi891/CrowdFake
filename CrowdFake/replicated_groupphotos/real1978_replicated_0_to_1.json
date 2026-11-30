@@ -1,0 +1,60 @@
+{
+    "image_path": "/home/sharayu/Real/real1978.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        340.34478759765625,
+        147.6196746826172,
+        413.8755798339844,
+        237.9318084716797
+    ],
+    "destination_bbox": [
+        422.73193359375,
+        206.55126953125,
+        488.4136657714844,
+        287.262939453125
+    ],
+    "source_yolo_track_id": 1,
+    "destination_yolo_track_id": 0,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 1,
+            "bbox": [
+                313,
+                126,
+                429,
+                246
+            ]
+        },
+        {
+            "id": 0,
+            "bbox": [
+                412,
+                191,
+                499,
+                292
+            ]
+        },
+        {
+            "id": 3,
+            "bbox": [
+                557,
+                207,
+                633,
+                306
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                616,
+                145,
+                692,
+                235
+            ]
+        }
+    ]
+}

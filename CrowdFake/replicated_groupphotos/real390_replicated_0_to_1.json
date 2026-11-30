@@ -1,0 +1,42 @@
+{
+    "image_path": "/home/sharayu/Real/real390.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        212.71322631835938,
+        121.48653411865234,
+        449.434326171875,
+        461.93701171875
+    ],
+    "destination_bbox": [
+        512.56787109375,
+        71.87382507324219,
+        768.6510009765625,
+        413.01806640625
+    ],
+    "source_yolo_track_id": 0,
+    "destination_yolo_track_id": 1,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 0,
+            "bbox": [
+                170,
+                115,
+                484,
+                471
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                479,
+                52,
+                825,
+                430
+            ]
+        }
+    ]
+}

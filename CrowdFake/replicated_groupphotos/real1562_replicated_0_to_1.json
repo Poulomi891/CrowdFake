@@ -1,0 +1,105 @@
+{
+    "image_path": "/home/sharayu/Real/real1562.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        94.54786682128906,
+        277.3221740722656,
+        125.07292175292969,
+        316.46923828125
+    ],
+    "destination_bbox": [
+        174.0150146484375,
+        300.07147216796875,
+        208.8830108642578,
+        342.159423828125
+    ],
+    "source_yolo_track_id": 6,
+    "destination_yolo_track_id": 0,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 6,
+            "bbox": [
+                89,
+                272,
+                133,
+                318
+            ]
+        },
+        {
+            "id": 0,
+            "bbox": [
+                170,
+                293,
+                213,
+                343
+            ]
+        },
+        {
+            "id": 8,
+            "bbox": [
+                243,
+                271,
+                279,
+                315
+            ]
+        },
+        {
+            "id": 3,
+            "bbox": [
+                302,
+                278,
+                351,
+                328
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                426,
+                268,
+                469,
+                317
+            ]
+        },
+        {
+            "id": 5,
+            "bbox": [
+                531,
+                288,
+                571,
+                343
+            ]
+        },
+        {
+            "id": 4,
+            "bbox": [
+                565,
+                288,
+                616,
+                348
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                680,
+                182,
+                743,
+                256
+            ]
+        },
+        {
+            "id": 7,
+            "bbox": [
+                731,
+                306,
+                784,
+                372
+            ]
+        }
+    ]
+}

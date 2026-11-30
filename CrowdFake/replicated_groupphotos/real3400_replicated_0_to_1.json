@@ -1,0 +1,105 @@
+{
+    "image_path": "/home/sharayu/Real/real3400.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        32.119728088378906,
+        180.27951049804688,
+        47.81474685668945,
+        200.71517944335938
+    ],
+    "destination_bbox": [
+        105.51673889160156,
+        294.46710205078125,
+        169.07456970214844,
+        370.71685791015625
+    ],
+    "source_yolo_track_id": null,
+    "destination_yolo_track_id": 3,
+    "source_yolo_pos": null,
+    "destination_yolo_pos": 0,
+    "face_coordinates": [
+        {
+            "id": 3,
+            "bbox": [
+                83,
+                283,
+                176,
+                379
+            ]
+        },
+        {
+            "id": 0,
+            "bbox": [
+                227,
+                293,
+                296,
+                372
+            ]
+        },
+        {
+            "id": 6,
+            "bbox": [
+                246,
+                583,
+                310,
+                656
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                360,
+                276,
+                454,
+                378
+            ]
+        },
+        {
+            "id": 7,
+            "bbox": [
+                480,
+                44,
+                585,
+                146
+            ]
+        },
+        {
+            "id": 4,
+            "bbox": [
+                551,
+                312,
+                631,
+                412
+            ]
+        },
+        {
+            "id": 8,
+            "bbox": [
+                673,
+                49,
+                762,
+                127
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                684,
+                305,
+                805,
+                424
+            ]
+        },
+        {
+            "id": 5,
+            "bbox": [
+                784,
+                283,
+                929,
+                416
+            ]
+        }
+    ]
+}

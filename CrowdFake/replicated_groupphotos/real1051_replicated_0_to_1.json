@@ -1,0 +1,105 @@
+{
+    "image_path": "/home/sharayu/Real/real1051.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        78.50792694091797,
+        49.694061279296875,
+        102.45569610595703,
+        78.78868865966797
+    ],
+    "destination_bbox": [
+        138.3048095703125,
+        72.77850341796875,
+        160.5545654296875,
+        101.26820373535156
+    ],
+    "source_yolo_track_id": 8,
+    "destination_yolo_track_id": 5,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 8,
+            "bbox": [
+                77,
+                47,
+                105,
+                79
+            ]
+        },
+        {
+            "id": 5,
+            "bbox": [
+                136,
+                70,
+                163,
+                102
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                173,
+                76,
+                208,
+                110
+            ]
+        },
+        {
+            "id": 4,
+            "bbox": [
+                207,
+                43,
+                235,
+                75
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                237,
+                52,
+                270,
+                86
+            ]
+        },
+        {
+            "id": 3,
+            "bbox": [
+                264,
+                35,
+                294,
+                73
+            ]
+        },
+        {
+            "id": 7,
+            "bbox": [
+                300,
+                67,
+                331,
+                98
+            ]
+        },
+        {
+            "id": 6,
+            "bbox": [
+                343,
+                54,
+                377,
+                86
+            ]
+        },
+        {
+            "id": 0,
+            "bbox": [
+                402,
+                23,
+                430,
+                56
+            ]
+        }
+    ]
+}

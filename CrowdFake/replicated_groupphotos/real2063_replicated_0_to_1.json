@@ -1,0 +1,105 @@
+{
+    "image_path": "/home/sharayu/Real/real2063.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        343.5349426269531,
+        348.6220703125,
+        402.607177734375,
+        424.10418701171875
+    ],
+    "destination_bbox": [
+        446.9566955566406,
+        407.57843017578125,
+        488.4189453125,
+        456.9222717285156
+    ],
+    "source_yolo_track_id": 0,
+    "destination_yolo_track_id": 1,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 0,
+            "bbox": [
+                338,
+                341,
+                405,
+                426
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                440,
+                398,
+                495,
+                459
+            ]
+        },
+        {
+            "id": 5,
+            "bbox": [
+                460,
+                187,
+                506,
+                239
+            ]
+        },
+        {
+            "id": 8,
+            "bbox": [
+                522,
+                294,
+                573,
+                354
+            ]
+        },
+        {
+            "id": 7,
+            "bbox": [
+                568,
+                320,
+                641,
+                389
+            ]
+        },
+        {
+            "id": 6,
+            "bbox": [
+                571,
+                423,
+                636,
+                492
+            ]
+        },
+        {
+            "id": 3,
+            "bbox": [
+                605,
+                123,
+                666,
+                198
+            ]
+        },
+        {
+            "id": 4,
+            "bbox": [
+                648,
+                337,
+                733,
+                437
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                723,
+                106,
+                791,
+                192
+            ]
+        }
+    ]
+}

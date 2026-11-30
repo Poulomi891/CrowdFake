@@ -1,0 +1,51 @@
+{
+    "image_path": "/home/sharayu/Real/real380.jpg",
+    "manipulation_type": "face_morph_and_replace",
+    "source_face1_index": 0,
+    "source_face2_index": 1,
+    "destination_face_index": 1,
+    "source1_bbox": [
+        117.15611267089844,
+        95.52359008789062,
+        147.57867431640625,
+        138.1259307861328
+    ],
+    "source2_bbox": [
+        159.53858947753906,
+        84.40239715576172,
+        195.87123107910156,
+        130.0399169921875
+    ],
+    "destination_bbox": [
+        159.53858947753906,
+        84.40239715576172,
+        195.87123107910156,
+        130.0399169921875
+    ],
+    "source1_yolo_track_id": 0,
+    "source2_yolo_track_id": 1,
+    "destination_yolo_track_id": 1,
+    "source1_yolo_pos": 0,
+    "source2_yolo_pos": 1,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 0,
+            "bbox": [
+                110.15540313720703,
+                92.7479019165039,
+                162.4334259033203,
+                142.23989868164062
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                152.89845275878906,
+                79.33206176757812,
+                208.4261474609375,
+                133.14059448242188
+            ]
+        }
+    ]
+}

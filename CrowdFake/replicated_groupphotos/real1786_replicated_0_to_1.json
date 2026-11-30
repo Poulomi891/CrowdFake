@@ -1,0 +1,105 @@
+{
+    "image_path": "/home/sharayu/Real/real1786.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        154.20697021484375,
+        301.015625,
+        223.63612365722656,
+        399.17340087890625
+    ],
+    "destination_bbox": [
+        184.17971801757812,
+        157.92166137695312,
+        247.9759521484375,
+        253.12533569335938
+    ],
+    "source_yolo_track_id": 1,
+    "destination_yolo_track_id": 0,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 1,
+            "bbox": [
+                142,
+                302,
+                230,
+                402
+            ]
+        },
+        {
+            "id": 0,
+            "bbox": [
+                172,
+                157,
+                256,
+                257
+            ]
+        },
+        {
+            "id": 3,
+            "bbox": [
+                335,
+                31,
+                413,
+                117
+            ]
+        },
+        {
+            "id": 4,
+            "bbox": [
+                376,
+                320,
+                462,
+                423
+            ]
+        },
+        {
+            "id": 5,
+            "bbox": [
+                518,
+                63,
+                583,
+                146
+            ]
+        },
+        {
+            "id": 7,
+            "bbox": [
+                525,
+                321,
+                608,
+                426
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                632,
+                196,
+                709,
+                294
+            ]
+        },
+        {
+            "id": 8,
+            "bbox": [
+                699,
+                351,
+                770,
+                439
+            ]
+        },
+        {
+            "id": 6,
+            "bbox": [
+                800,
+                142,
+                883,
+                245
+            ]
+        }
+    ]
+}

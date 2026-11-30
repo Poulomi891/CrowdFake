@@ -1,0 +1,51 @@
+{
+    "image_path": "/home/sharayu/Real/real1326.jpg",
+    "manipulation_type": "face_morph_and_replace",
+    "source_face1_index": 0,
+    "source_face2_index": 1,
+    "destination_face_index": 1,
+    "source1_bbox": [
+        193.21546936035156,
+        22.894939422607422,
+        246.8763427734375,
+        103.30913543701172
+    ],
+    "source2_bbox": [
+        265.6604919433594,
+        72.94760131835938,
+        319.6195983886719,
+        152.6576690673828
+    ],
+    "destination_bbox": [
+        265.6604919433594,
+        72.94760131835938,
+        319.6195983886719,
+        152.6576690673828
+    ],
+    "source1_yolo_track_id": 1,
+    "source2_yolo_track_id": 0,
+    "destination_yolo_track_id": 0,
+    "source1_yolo_pos": 0,
+    "source2_yolo_pos": 1,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 1,
+            "bbox": [
+                183.59292602539062,
+                22.532045364379883,
+                251.00331115722656,
+                106.0541763305664
+            ]
+        },
+        {
+            "id": 0,
+            "bbox": [
+                261.91302490234375,
+                69.87228393554688,
+                326.8153076171875,
+                156.524658203125
+            ]
+        }
+    ]
+}

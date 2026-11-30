@@ -1,0 +1,105 @@
+{
+    "image_path": "/home/sharayu/Real/real2733.jpg",
+    "manipulation_type": "face_replication",
+    "source_face_index": 0,
+    "destination_face_index": 1,
+    "source_bbox": [
+        150.05355834960938,
+        642.96484375,
+        228.99261474609375,
+        738.7235107421875
+    ],
+    "destination_bbox": [
+        192.3675537109375,
+        123.17279052734375,
+        276.0503845214844,
+        237.56883239746094
+    ],
+    "source_yolo_track_id": 6,
+    "destination_yolo_track_id": 2,
+    "source_yolo_pos": 0,
+    "destination_yolo_pos": 1,
+    "face_coordinates": [
+        {
+            "id": 6,
+            "bbox": [
+                143,
+                648,
+                236,
+                740
+            ]
+        },
+        {
+            "id": 2,
+            "bbox": [
+                187,
+                115,
+                284,
+                239
+            ]
+        },
+        {
+            "id": 1,
+            "bbox": [
+                240,
+                380,
+                361,
+                538
+            ]
+        },
+        {
+            "id": 3,
+            "bbox": [
+                383,
+                59,
+                498,
+                184
+            ]
+        },
+        {
+            "id": 5,
+            "bbox": [
+                440,
+                262,
+                540,
+                380
+            ]
+        },
+        {
+            "id": 0,
+            "bbox": [
+                551,
+                72,
+                668,
+                206
+            ]
+        },
+        {
+            "id": 4,
+            "bbox": [
+                593,
+                397,
+                716,
+                557
+            ]
+        },
+        {
+            "id": 8,
+            "bbox": [
+                672,
+                574,
+                765,
+                682
+            ]
+        },
+        {
+            "id": 7,
+            "bbox": [
+                711,
+                144,
+                850,
+                299
+            ]
+        }
+    ]
+}
