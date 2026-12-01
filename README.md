@@ -357,8 +357,6 @@ P. Bhattacharya is supported through the TCS PhD fellowship. The work is partial
 
 CrowdFake is derived from the Images of Groups dataset and the Human Faces dataset, and its use is subject to the terms of those source datasets.
 
-License: **TBA**
-
 ## Contact
 
 Akshay Agarwal (corresponding author): akagarwal@iiserb.ac.in
