@@ -99,6 +99,9 @@ The base dataset (12,000 JPEG images with one JSON annotation each, about 2 GB) 
 
 **<https://drive.google.com/drive/folders/1pEiQvEwn6peBqZoqFNkxU9Vju3kV9CWy?usp=drive_link>**
 
+**License agreement:** 
+Access to the dataset requires a signed license agreement. Please visit our research page, https://tbvl22.github.io/website/datasets.html, where you will find the license agreement. Sign the agreement and send it by email to akagarwal@iiserb.ac.in to get access to the Google Drive link of the dataset
+
 After downloading, place the dataset in the `CrowdFake/` folder of this repository, so that the four subfolders sit directly inside it:
 
 ```text
