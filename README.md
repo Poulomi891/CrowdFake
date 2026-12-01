@@ -3,10 +3,10 @@
 **Sharayu Borade, Poulomi Bhattacharya, Akshay Agarwal**
 Department of Data Science and Engineering, IISER Bhopal, India
 
-**Paper:** TBA &nbsp;|&nbsp; **Dataset:** [Google Drive](https://drive.google.com/drive/folders/1pEiQvEwn6peBqZoqFNkxU9Vju3kV9CWy?usp=drive_link)
+**Paper:** https://www.sciencedirect.com/science/article/pii/S0167865526003843
 
 <p align="center">
-  <img src="assets/crowdfake_samples.jpg" width="85%" alt="A CrowdFake group photograph and its FR, FM and CR versions">
+  <img src="assets/Generated_sample.png" width="85%" alt="A CrowdFake group photograph and its FR, FM and CR versions">
 </p>
 <p align="center"><em>A real group photograph from CrowdFake (REAL) and its three manipulated versions: intra-image face replication (FR), intra-image face morphing (FM) and inter-image cross-identity synthesis (CR). Each manipulated image contains exactly one manipulated face (pink box).</em></p>
 
